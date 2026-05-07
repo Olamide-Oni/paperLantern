@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper Lantern Books</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <div class="logo" aria-hidden="true">
+                <span class="logo-mark"></span>
+                <span class="logo-dot"></span>
+            </div>
+            <div>
+                <p class="brand-kicker">Independent bookseller</p>
+                <h1>Paper Lantern Books</h1>
+            </div>
+        </div>
+
+        <nav class="site-nav">
+            <a href="#featured">Featured</a>
+            <a href="#about">About</a>
+            <a href="#visit">Visit</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Curated stories for slow afternoons</p>
+                <h2>Your next favorite book is already on the shelf.</h2>
+                <p class="hero-text">
+                    Paper Lantern Books is a small neighborhood shop focused on fiction,
+                    thoughtful nonfiction, and gift-worthy classics.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#featured">Browse picks</a>
+                    <button class="button button-secondary" id="highlightButton" type="button">Show staff pick</button>
+                </div>
+            </div>
+
+            <aside class="hero-card">
+                <p class="card-label">This week</p>
+                <h3>Buy 2 paperbacks, get 1 bookmark free</h3>
+                <p>
+                    Simple, cozy, and easy to test. This page is intentionally lightweight and static.
+                </p>
+            </aside>
+        </section>
+
+        <section class="featured" id="featured">
+            <div class="section-heading">
+                <p class="eyebrow">Featured titles</p>
+                <h2>Books readers keep reaching for</h2>
+            </div>
+
+            <div class="book-grid">
+                <article class="book-card" data-book>
+                    <div class="book-cover cover-1"></div>
+                    <h3>The Quiet Harbor</h3>
+                    <p>Literary fiction</p>
+                    <span>$16.99</span>
+                </article>
+
+                <article class="book-card is-featured" data-book>
+                    <div class="book-cover cover-2"></div>
+                    <h3>Atlas of Small Wonders</h3>
+                    <p>Travel and essays</p>
+                    <span>$21.50</span>
+                </article>
+
+                <article class="book-card" data-book>
+                    <div class="book-cover cover-3"></div>
+                    <h3>Midnight Margins</h3>
+                    <p>Mystery</p>
+                    <span>$14.25</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div>
+                <p class="eyebrow">Why us</p>
+                <h2>Small shop energy, carefully chosen shelves.</h2>
+            </div>
+            <p>
+                We keep a compact catalog, friendly recommendations, and a storefront that feels warm instead of busy.
+                For a test site, this gives you a clean landing page with a logo, sections, buttons, and a bit of interactivity.
+            </p>
+        </section>
+
+        <section class="visit" id="visit">
+            <div>
+                <p class="eyebrow">Visit</p>
+                <h2>Open daily</h2>
+            </div>
+            <div class="visit-details">
+                <p>14 Maple Street, Corner Market Plaza</p>
+                <p>Mon-Sat: 9am-7pm</p>
+                <p>Sun: 11am-5pm</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Paper Lantern Books</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
